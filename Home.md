@@ -2,7 +2,7 @@
 
 ## Ejemplos / Examples
 
-draw(){
+`function draw(){`
 
 ~~~js
 
@@ -16,13 +16,13 @@ endRot()
 
 ~~~
 
-}
+`}`
 
 ![ej1](http://andressenn.com/leparc-lc/ej1.jpg)
 
 ----
 
-draw(){
+`function draw(){`
 
 ~~~js
 
@@ -48,6 +48,6 @@ mirrorY()
 
 ~~~
 
-}
+`}`
 
 ![ej1](http://andressenn.com/leparc-lc/ej2.jpg)
