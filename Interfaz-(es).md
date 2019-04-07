@@ -2,8 +2,31 @@
 
 ### Bloques
 
-----
-
 Cada bloque se ejecuta por separado. Todo sucede en el `loop` principal (`draw(){}`)
 
-<img src="http://andressenn.com/leparc-lc/interfaz/es/bloques.jpg" alt="bloques" width="800"/>
+----
+
+<img src="http://andressenn.com/leparc-lc/interfaz/es/bloques.jpg" alt="bloques" />
+
+### Configuraciones
+
+----
+
+`Ctrl+TAB` Abre y cierra la ventana de configuraciones
+
+<table>
+<tr>
+<td>
+<img src="http://andressenn.com/leparc-lc/interfaz/es/config.jpg" alt="config" width="400"/>
+</td>
+<td>
+<img src="http://andressenn.com/leparc-lc/interfaz/es/config-d.jpg" alt="config" width="400"/>
+</td>
+</tr>
+</table>
+
+* **AUTO RENDER**: Activado, hace que el bloque loop: se evaúe automáticamente
+* **MODO**: Existen tres modos para interconectarse entre computadoras
+   1. *LOCAL*: Por defecto. No se conecta a la red
+   2. *SERVIDOR*: Una vez seleccionado se convierte en servidor y está listo para codificar colaborativamente. Solo puede haber uno
+   3. *CLIENTE*: Seleccionado, busca conectarse al servidor (configurar ip y puerto en *leparc_resources/config*/config.txt)
